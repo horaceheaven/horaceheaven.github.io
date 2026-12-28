@@ -62,6 +62,8 @@ redirect_from:
 
 ## Tech Posts
 
+### [KubeCon North America 2026: Inference Infrastructure Takeaways](/publications/kubecon-north-america-2026-inference-infrastructure-takeaways)
+
 ### [Useful Resources To Learn Generative AI](/publications/generative-ai)
 
 ### [Best Practice For Developing Platforms On Kubernetes](/publications/kubernetes-best-practices)
